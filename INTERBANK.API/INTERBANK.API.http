@@ -1,0 +1,6 @@
+@INTERBANK.API_HostAddress = http://localhost:5286
+
+GET {{INTERBANK.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
